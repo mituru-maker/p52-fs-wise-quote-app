@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>名言ジェネレーター</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>名言ジェネレーター</h1>
+        </header>
+        
+        <main>
+            <div class="quote-container">
+                <div class="quote-text" id="quoteText">
+                    読み込み中...
+                </div>
+                <div class="quote-author" id="quoteAuthor">
+                    - 著者
+                </div>
+            </div>
+            
+            <div class="button-container">
+                <button id="nextQuoteBtn" class="next-quote-btn">
+                    次の名言
+                </button>
+            </div>
+            
+            <div class="error-message" id="errorMessage">
+                名言の取得に失敗しました
+            </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
